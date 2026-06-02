@@ -1,0 +1,8 @@
+{
+  "name": "SportVision AI – Real-Time Sports Analytics Platform",
+  "description": "Real-time sports analytics platform with live scores, AI-powered match predictions, tactical reports, fantasy advice, and dynamic visualization dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
